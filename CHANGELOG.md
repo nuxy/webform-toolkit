@@ -62,3 +62,11 @@ The following items are **breaking changes** and not supported in prior releases
 
 - Override serialize-javascript (see mochajs/mocha#5781)
 - Upgraded outdated NPM dependencies
+
+## [3.2.0] - 2026-12-20
+
+- Upgraded @wdio to v10 major release
+- Upgraded SASS to v2 major release
+- Upgraded ESLint to v10 major release
+- Upgraded @node-minify to v11 major release
+- Upgraded Babel to v8 major release
