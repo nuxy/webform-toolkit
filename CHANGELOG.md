@@ -6,8 +6,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0) a
 
 ## [3.0.0] - 2024-02-24
 
-### Changed
-
 The following items are **breaking changes** and not supported in prior releases.
 
 - Updated future releases to be installed via [NPM](https://npmjs.com) vs [Bower](https://bower.io) (legacy only).
@@ -21,25 +19,16 @@ The following items are **breaking changes** and not supported in prior releases
 
 ## [3.0.2] - 2024-02-29
 
-### Updated
-
 - Replaced Travis-CI with Github workflow
 
 ## [3.1.0] - 2024-04-02
-
-### Added
 
 - Support extended INPUT types
 
 ## [3.1.1] - 2024-04-19
 
-### Added
-
 - Support submit button INPUT type
 - Ability to override submit button (`submit: false`)
-
-### Updated
-
 - Removed DIV wrapper on hidden/submit elements
 
 ## [3.1.2] - 2024-04-23
@@ -50,12 +39,7 @@ The following items are **breaking changes** and not supported in prior releases
 
 ## [3.1.3] - 2024-06-07
 
-### Added
-
 - Support tokens in [description field](https://github.com/nuxy/webform-toolkit/tree/master?tab=readme-ov-file#supported-text-tokens)
-
-### Updated
-
 - Upgraded outdated NPM dependencies
 
 ## [3.1.4] - 2024-07-13
