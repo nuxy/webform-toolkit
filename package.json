@@ -9,7 +9,7 @@
     "sass": "sass src/webform-toolkit.scss dist/webform-toolkit.css",
     "minify-css": "node-minify --compressor clean-css --input 'dist/webform-toolkit.css' --output 'dist/webform-toolkit.min.css'",
     "minify-js": "node-minify --compressor uglify-js --input 'dist/webform-toolkit.js' --output 'dist/webform-toolkit.min.js'",
-    "prepack": "npm run build",
+    "prepack": "npm run lint && npm run build",
     "test": "wdio wdio.conf.js"
   },
   "repository": {
